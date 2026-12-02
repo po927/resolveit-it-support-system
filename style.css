@@ -1,0 +1,283 @@
+
+/* GENERAL PAGE DESIGN */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+/* TOP HEADER */
+
+.topbar {
+    background: #14213d;
+    color: white;
+    padding: 25px 40px;
+}
+
+.topbar h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #cbd5e1;
+}
+
+/* MAIN CONTENT */
+
+.container {
+    max-width: 1100px;
+    margin: 35px auto;
+    padding: 0 20px;
+}
+
+/* WELCOME SECTION */
+
+.welcome {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.welcome h2 {
+    margin-bottom: 10px;
+    color: #14213d;
+}
+
+/* DASHBOARD CARDS */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: #64748b;
+    font-size: 15px;
+}
+
+.card p {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-top: 15px;
+}
+
+/* SUPPORT AND TICKET SECTIONS */
+
+.support-section,
+.ticket-section,
+.history-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: #14213d;
+    margin-bottom: 18px;
+}
+
+/* INPUT FIELDS */
+
+textarea,
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+/* BUTTONS */
+
+button {
+    background: #2563eb;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* SOLUTION DISPLAY */
+
+#solutionBox {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background: #eff6ff;
+    line-height: 1.7;
+}
+
+/* TICKET HISTORY */
+
+.ticket {
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    background: #14213d;
+    color: white;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        padding: 20px;
+    }
+
+    .container {
+        margin-top: 20px;
+    }
+}
+
+/* ==========================================
+   IT KNOWLEDGE BASE DESIGN
+========================================== */
+
+.knowledge-section {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.knowledge-section p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #64748b;
+}
+
+.search-container {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.search-container input {
+    flex: 1;
+}
+
+#knowledgeResults {
+    margin-top: 20px;
+    line-height: 1.7;
+}
+
+#knowledgeResults .ticket {
+    border-left: 4px solid #2563eb;
+    margin-bottom: 15px;
+    background: #f8fafc;
+}
+
+#knowledgeResults h3 {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .search-container {
+        flex-direction: column;
+    }
+
+    .search-container button {
+        width: 100%;
+    }
+}
+
+/* ADVANCED TICKET MANAGEMENT */
+
+.filter-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.filter-container select {
+    flex: 1;
+}
+
+.ticket {
+    background: #f8fafc;
+    border-left: 4px solid #2563eb;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.ticket p {
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.ticket button {
+    margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+    .filter-container {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+/* CSV EXPORT BUTTON */
+
+#exportTicketsButton {
+    background: #15803d;
+    margin-bottom: 18px;
+}
+
+#exportTicketsButton:hover {
+    background: #166534;
+}
+

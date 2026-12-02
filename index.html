@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JTP IT Support Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <h1>ResolveIT | IT Support Assistant</h1>
+        <p>Your personal technical support workspace</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Welcome to ResolveIT</h2>
+            <p>Identify technical issues, explore solutions and manage support tickets.</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Total Tickets</h3>
+                <p id="totalTickets">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Open Tickets</h3>
+                <p id="openTickets">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Resolved Tickets</h3>
+                <p id="resolvedTickets">0</p>
+            </div>
+        </section>
+
+        <section class="support-section">
+            <h2>Describe Your Technical Problem</h2>
+
+            <textarea id="issueInput"
+                placeholder="Example: My internet connection is not working..."></textarea>
+
+            <button id="diagnoseButton">Find a Solution</button>
+
+            <div id="solutionBox"></div>
+        </section>
+
+        <section class="ticket-section">
+            <h2>Create a Support Ticket</h2>
+
+            <input type="text" id="userName" placeholder="Your name">
+
+            <input type="text" id="ticketIssue" placeholder="Describe your issue">
+
+            <select id="priority">
+                <option value="Low">Low Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="High">High Priority</option>
+            </select>
+
+            <button id="createTicketButton">Create Ticket</button>
+        </section>
+
+      
+<section class="history-section">
+
+    <h2>Support Ticket History</h2>
+
+    <div class="filter-container">
+
+        <select id="statusFilter">
+            <option value="All">All Tickets</option>
+            <option value="Open">Open Tickets</option>
+            <option value="Resolved">Resolved Tickets</option>
+        </select>
+
+        <select id="priorityFilter">
+            <option value="All">All Priorities</option>
+            <option value="High">High Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="Low">Low Priority</option>
+        </select>
+
+    </div>
+    <button id="exportTicketsButton">
+    Export Tickets as CSV
+</button>
+
+    <div id="ticketList"></div>
+
+</section>
+
+<!-- IT KNOWLEDGE BASE -->
+
+<section class="knowledge-section">
+
+    <h2>IT Knowledge Base</h2>
+
+    <p>Search for technical concepts, definitions and troubleshooting information.</p>
+
+    <div class="search-container">
+        <input
+            type="text"
+            id="knowledgeSearch"
+            placeholder="Search: DNS, firewall, IP address, phishing..."
+        >
+
+        <button id="searchKnowledgeButton">
+            Search
+        </button>
+    </div>
+
+    <div id="knowledgeResults"></div>
+
+</section>
+
+
+    </main>
+
+    <footer>
+        <p>IT Support Assistant </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
